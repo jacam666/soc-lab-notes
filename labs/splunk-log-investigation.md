@@ -20,7 +20,7 @@ In a TryHackMe lab, I searched Splunk’s internal logs and found an `Applicatio
 
 ```spl
 
-index=\_internal sourcetype=splunkd "ApplicationUpdater" "Connect Timeout"
+index=_internal sourcetype=splunkd "ApplicationUpdater" "Connect Timeout"
 
 | stats count by host
 
